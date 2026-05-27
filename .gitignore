@@ -32,6 +32,6 @@ wheels/
 .DS_Store
 
 # Models
-models/
 *.pkl
+!models/*.pkl
 *.joblib
