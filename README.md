@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # House Price Prediction Model with Flask
 
 A machine learning project that trains a linear regression model to predict house prices and deploys it via a Flask REST API with a beautiful, interactive web UI.
@@ -377,3 +378,4 @@ For issues or questions:
 **Built with ❤️ using Flask, scikit-learn, and vanilla JavaScript**
 
 Happy predicting! 🎉
+
